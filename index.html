@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXORA DIGITAL builds modern, fast, responsive websites that help small businesses, local companies and entrepreneurs grow online.">
+  <meta name="theme-color" content="#05060a">
+  <meta property="og:title" content="NEXORA DIGITAL — We Build Websites That Grow Your Business">
+  <meta property="og:description" content="Professional websites designed to attract customers, build trust and help your business grow online.">
+  <meta property="og:type" content="website">
+  <title>NEXORA DIGITAL — We Build Websites That Grow Your Business</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%2305060a'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+  <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="NEXORA DIGITAL Home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">NEXORA<span class="brand-accent"> DIGITAL</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#portfolio" data-i18n="navWork">Work</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#process" data-i18n="navProcess">Process</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
+            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          </div>
+          <button type="button" class="btn btn-sm btn-secondary" id="openSettingsBtn" aria-haspopup="dialog" aria-controls="settingsModal">
+            <span aria-hidden="true">⚙</span> <span data-i18n="settingsBtn">Settings</span>
+          </button>
+        </div>
+        <a class="btn btn-sm btn-primary" href="#contact" data-prefill-service="Business Website" data-i18n="navQuote">Request a Free Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> <span data-i18n="heroEyebrow">NEXORA DIGITAL · WEB DESIGN AGENCY</span></div>
+          <h1 data-i18n-html="heroHeadline">WE BUILD WEBSITES THAT <span class="text-gradient">GROW YOUR BUSINESS.</span></h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Professional websites designed to attract customers, build trust and help your business grow online.</p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary" href="#contact" data-prefill-service="Business Website" data-i18n-html="ctaPrimary">Get Your Website <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="#portfolio" data-i18n-html="ctaSecondary">View Our Work <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#contact" data-prefill-service="Business Website" data-i18n="ctaGhost">Request a Free Quote</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Core agency standards">
+            <li data-i18n="hl1">Mobile-First &amp; Desktop Responsive</li>
+            <li data-i18n="hl2">Transparent €249 / €499 / €799 Packages</li>
+            <li data-i18n="hl3">Direct Human Communication</li>
+          </ul>
+        </div>
+
+        <div class="hero-showcase" aria-label="Interactive website concept preview">
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="browser-url" id="previewUrl">concept-barbershop.nexora.site</div>
+              <div class="browser-switcher" role="group" aria-label="Switch concept preview">
+                <button type="button" class="switch-btn active" data-preview="barber">01</button>
+                <button type="button" class="switch-btn" data-preview="restaurant">02</button>
+                <button type="button" class="switch-btn" data-preview="garage">03</button>
+              </div>
+            </div>
+
+            <div class="preview-canvas theme-barber" id="previewCanvas">
+              <div class="preview-nav">
+                <strong id="previewBrand">BLADE &amp; CO.</strong>
+                <span data-i18n="previewNavRight">SERVICES · MENU · CONTACT</span>
+              </div>
+              <div class="preview-body">
+                <span class="preview-badge" id="previewBadge">CONCEPT DEMO · BARBERSHOP</span>
+                <h2 id="previewHeadline">Sharp Cuts.<br>Effortless Booking.</h2>
+                <p id="previewSub">Clean mobile layout designed so local clients can check prices and reach out in seconds.</p>
+                <div class="preview-actions">
+                  <button type="button" class="preview-cta-btn" id="heroInspectDemoBtn" data-demo="barber" data-i18n="previewInspect">Inspect Concept ↗</button>
+                  <a href="#contact" class="preview-secondary-link" id="heroQuoteLink" data-i18n="previewUseLayout">Use This Layout</a>
+                </div>
+              </div>
+              <div class="preview-footer">
+                <span id="previewIndex">CONCEPT 01 / 03</span>
+                <span data-i18n="previewFooterRight">RESPONSIVE DESKTOP &amp; MOBILE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY INTRODUCTION & BENEFITS -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="aboutEyebrow">01 / ABOUT NEXORA DIGITAL</span>
+            <h2 data-i18n="aboutTitle">Built for local businesses ready to stand out online.</h2>
+          </div>
+          <p class="section-lead" data-i18n="aboutLead">Many capable local businesses lose inquiries because their website is outdated, slow, hard to use on a phone, or missing. NEXORA DIGITAL builds clear, trustworthy websites focused on real customer action.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="card benefit-card">
+            <div class="icon-box" aria-hidden="true">01</div>
+            <h3 data-i18n="ben1Title">Clear Customer Conversion</h3>
+            <p data-i18n="ben1Desc">Focused sections, clear service explanations, and direct call-to-action paths help visitors request a quote or call with confidence.</p>
+          </article>
+          <article class="card benefit-card">
+            <div class="icon-box" aria-hidden="true">02</div>
+            <h3 data-i18n="ben2Title">Designed for Mobile &amp; Desktop</h3>
+            <p data-i18n="ben2Desc">Built so your layout, typography, and buttons adapt cleanly across smartphones, tablets, and widescreen monitors.</p>
+          </article>
+          <article class="card benefit-card">
+            <div class="icon-box" aria-hidden="true">03</div>
+            <h3 data-i18n="ben3Title">Fast &amp; Search-Friendly Structure</h3>
+            <p data-i18n="ben3Desc">Semantic HTML5, clean CSS, metadata, and structured headings give your site a solid foundation for search visibility.</p>
+          </article>
+          <article class="card benefit-card">
+            <div class="icon-box" aria-hidden="true">04</div>
+            <h3 data-i18n="ben4Title">Honest Scope &amp; Pricing</h3>
+            <p data-i18n="ben4Desc">Every project starts with a clear written scope and transparent pricing—with zero surprise charges or automatic billing.</p>
+          </article>
+        </div>
+
+        <div class="industries-strip" aria-label="Target businesses">
+          <span class="industries-label" data-i18n="industriesLabel">Target customers we build for:</span>
+          <div class="industry-tags">
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Barbershops and hair salons" data-i18n="ind1">Barbershops &amp; Hair Salons</button>
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Restaurants and cafés" data-i18n="ind2">Restaurants &amp; Cafés</button>
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Garages and car dealerships" data-i18n="ind3">Garages &amp; Car Dealerships</button>
+            <button type="button" class="industry-tag" data-industry-service="E-commerce Website" data-industry-label="Clothing stores" data-i18n="ind4">Clothing Stores</button>
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Beauty salons" data-i18n="ind5">Beauty Salons</button>
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Construction companies" data-i18n="ind6">Construction Companies</button>
+            <button type="button" class="industry-tag" data-industry-service="Landing Page" data-industry-label="Freelancers" data-i18n="ind7">Freelancers</button>
+            <button type="button" class="industry-tag" data-industry-service="Business Website" data-industry-label="Local businesses and startups" data-i18n="ind8">Local Businesses &amp; Startups</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL 8 SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="srvEyebrow">02 / SERVICES</span>
+            <h2 data-i18n-html="srvTitle">Eight core web services <span class="text-muted">for growing businesses.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="srvLead">Each service explains what is included, who it is for, what problem it solves, and what you receive.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">01</span>
+              <h3 data-i18n="s1Title">Business Websites</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s1Inc">Custom multi-section or multi-page layout presenting your services, company story, value points, and quote form.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s1For">Local companies, construction firms, garages, salons, and service businesses.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s1Prob">Prevents lost trust when potential customers look you up online and find nothing or an outdated page.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s1Rec">A structured, responsive business website ready for launch with clear calls to action.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Business Website" data-i18n="s1Cta">Request a Quote for Business Website →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">02</span>
+              <h3 data-i18n="s2Title">Landing Pages</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s2Inc">Focused single-page design centered on one specific service, promotion, or lead-generation goal.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s2For">Freelancers, startups, seasonal campaigns, and businesses promoting a specific offer.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s2Prob">Keeps visitors focused on one clear message and inquiry path without distracting navigation.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s2Rec">A fast, persuasive single-page site designed to turn traffic into inquiries.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Landing Page" data-i18n="s2Cta">Request a Quote for Landing Page →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">03</span>
+              <h3 data-i18n="s3Title">E-commerce Websites</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s3Inc">Product presentation structure, category organization, responsive product grids, and storefront setup guidance.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s3For">Clothing stores, specialty shops, and local retailers selling products online.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s3Prob">Lets customers browse products and inquire or shop beyond physical store hours.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s3Rec">A clean online store layout and setup plan (third-party commerce/payment fees are separate and disclosed upfront).</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="E-commerce Website" data-i18n="s3Cta">Request a Quote for E-commerce →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">04</span>
+              <h3 data-i18n="s4Title">Website Redesign</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s4Inc">Visual refresh, cleaner layout hierarchy, improved typography, modernized sections, and mobile usability fixes.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s4For">Businesses with an existing website that looks dated, cluttered, or inconsistent on modern screens.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s4Prob">Replaces an old-fashioned first impression with a sharper, more credible digital presence.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s4Rec">A modernized website that preserves your core business information while upgrading design and clarity.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Website Redesign" data-i18n="s4Cta">Request a Quote for Redesign →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">05</span>
+              <h3 data-i18n="s5Title">Website Maintenance</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s5Inc">Text and photo updates, service or menu adjustments, link checks, and routine content upkeep.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s5For">Business owners who prefer delegating ongoing site updates rather than editing code themselves.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s5Prob">Keeps hours, offers, and contact details accurate so customers never see outdated information.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s5Rec">Reliable ongoing maintenance support under agreed terms—never auto-billed without consent.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Website Maintenance" data-i18n="s5Cta">Request a Quote for Maintenance →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">06</span>
+              <h3 data-i18n="s6Title">Website Optimization</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s6Inc">Asset optimization, clean code structure, heading/metadata review, and layout responsiveness improvements.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s6For">Sites that feel sluggish to load or lack clean on-page structure and readability.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s6Prob">Helps reduce visitor drop-off caused by slow loading or confusing page structure.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s6Rec">A cleaner, faster-loading website with improved structure and on-page SEO fundamentals.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Website Optimization" data-i18n="s6Cta">Request a Quote for Optimization →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">07</span>
+              <h3 data-i18n="s7Title">Mobile-Friendly Design</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s7Inc">Responsive grids, accessible tap targets, legible mobile font sizing, and mobile navigation menu.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s7For">Restaurants, cafés, salons, garages, and local services whose customers search on phones.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s7Prob">Fixes cramped text, overflowing elements, and awkward mobile menus on smartphones and tablets.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s7Rec">A responsive interface verified across desktop, tablet, and smartphone viewports.</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Mobile-Friendly Design" data-i18n="s7Cta">Request a Quote for Mobile Design →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="service-head">
+              <span class="service-num">08</span>
+              <h3 data-i18n="s8Title">Website Hosting Assistance</h3>
+            </div>
+            <dl class="service-details">
+              <dt data-i18n="dtIncludes">What it includes</dt>
+              <dd data-i18n="s8Inc">Practical guidance on domain names, DNS records, HTTPS/SSL setup, and publishing static/hosted sites.</dd>
+              <dt data-i18n="dtFor">Who it is for</dt>
+              <dd data-i18n="s8For">First-time website owners who want clear help getting their site online without technical guesswork.</dd>
+              <dt data-i18n="dtProblem">Problem it solves</dt>
+              <dd data-i18n="s8Prob">Eliminates confusion around connecting a domain, enabling HTTPS, and publishing files.</dd>
+              <dt data-i18n="dtReceive">What you receive</dt>
+              <dd data-i18n="s8Rec">Step-by-step launch assistance so your site is published cleanly over HTTPS (hosting/domain fees are separate).</dd>
+            </dl>
+            <a class="card-link" href="#contact" data-prefill-service="Website Hosting Assistance" data-i18n="s8Cta">Request a Quote for Hosting Help →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION (LABELED CONCEPT DEMOS ONLY) -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="portEyebrow">03 / PORTFOLIO &amp; CONCEPT DEMOS</span>
+            <h2 data-i18n-html="portTitle">Design concepts <span class="text-muted">by business category.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="portLead">Interactive concept demonstrations illustrating layout structure and responsive views. All items shown here are concept demonstrations, not completed client commissions.</p>
+        </div>
+
+        <div class="portfolio-toolbar" role="toolbar" aria-label="Filter concept demos">
+          <button type="button" class="filter-chip active" data-filter="all" data-i18n="fltAll">All Concepts (4)</button>
+          <button type="button" class="filter-chip" data-filter="salon" data-i18n="fltSalon">Barbershop &amp; Beauty</button>
+          <button type="button" class="filter-chip" data-filter="hospitality" data-i18n="fltHosp">Restaurant &amp; Café</button>
+          <button type="button" class="filter-chip" data-filter="automotive" data-i18n="fltAuto">Garage &amp; Dealership</button>
+          <button type="button" class="filter-chip" data-filter="construction" data-i18n="fltConst">Construction &amp; Store</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="card portfolio-card" data-category="salon" data-demo="barber">
+            <div class="portfolio-visual visual-barber">
+              <span class="concept-tag" data-i18n="conceptBadge">CONCEPT DEMO</span>
+              <div class="visual-mockup">
+                <small data-i18n="p1SubBadge">BARBERSHOP &amp; BEAUTY CONCEPT</small>
+                <h3>Blade &amp; Co. Barbers</h3>
+                <p data-i18n="p1Meta">Service Tiers · Hours &amp; Location · Mobile Inquiry</p>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <span class="category-label" data-i18n="p1Cat">CONCEPT DEMO · BARBERSHOPS &amp; SALONS</span>
+              <h3>Blade &amp; Co. Barbers</h3>
+              <p data-i18n="p1Desc">Shows how a barbershop or beauty salon can display services, pricing clarity, opening hours, and quick mobile contact options.</p>
+              <div class="portfolio-actions">
+                <button type="button" class="btn btn-sm btn-secondary open-demo-btn" data-demo="barber" data-i18n="inspectBtn">Inspect Responsive Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card portfolio-card" data-category="hospitality" data-demo="restaurant">
+            <div class="portfolio-visual visual-restaurant">
+              <span class="concept-tag" data-i18n="conceptBadge">CONCEPT DEMO</span>
+              <div class="visual-mockup">
+                <small data-i18n="p2SubBadge">RESTAURANT &amp; CAFÉ CONCEPT</small>
+                <h3>Atelier Bistro</h3>
+                <p data-i18n="p2Meta">Menu Highlights · Opening Hours · Table Requests</p>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <span class="category-label" data-i18n="p2Cat">CONCEPT DEMO · RESTAURANTS &amp; CAFÉS</span>
+              <h3>Atelier Bistro</h3>
+              <p data-i18n="p2Desc">Focused on helping guests check menu offerings, dietary notes, hours, and booking/contact details easily on any device.</p>
+              <div class="portfolio-actions">
+                <button type="button" class="btn btn-sm btn-secondary open-demo-btn" data-demo="restaurant" data-i18n="inspectBtn">Inspect Responsive Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card portfolio-card" data-category="automotive" data-demo="garage">
+            <div class="portfolio-visual visual-garage">
+              <span class="concept-tag" data-i18n="conceptBadge">CONCEPT DEMO</span>
+              <div class="visual-mockup">
+                <small data-i18n="p3SubBadge">GARAGE &amp; DEALERSHIP CONCEPT</small>
+                <h3>Apex Auto Service</h3>
+                <p data-i18n="p3Meta">Repair &amp; Inspection · Vehicle Listings · Quote Form</p>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <span class="category-label" data-i18n="p3Cat">CONCEPT DEMO · GARAGES &amp; CAR DEALERSHIPS</span>
+              <h3>Apex Auto Service</h3>
+              <p data-i18n="p3Desc">Structured around clear maintenance and inspection services, vehicle showcases, and direct service quote requests.</p>
+              <div class="portfolio-actions">
+                <button type="button" class="btn btn-sm btn-secondary open-demo-btn" data-demo="garage" data-i18n="inspectBtn">Inspect Responsive Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card portfolio-card" data-category="construction" data-demo="construction">
+            <div class="portfolio-visual visual-construction">
+              <span class="concept-tag" data-i18n="conceptBadge">CONCEPT DEMO</span>
+              <div class="visual-mockup">
+                <small data-i18n="p4SubBadge">CONSTRUCTION &amp; RETAIL CONCEPT</small>
+                <h3>Vanguard Build &amp; Goods</h3>
+                <p data-i18n="p4Meta">Project Scope · Catalog Layout · Estimate Request</p>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <span class="category-label" data-i18n="p4Cat">CONCEPT DEMO · CONSTRUCTION &amp; STORES</span>
+              <h3>Vanguard Build &amp; Goods</h3>
+              <p data-i18n="p4Desc">Illustrates structured project capability sections and clean product/estimate layouts adaptable to contractors or retail stores.</p>
+              <div class="portfolio-actions">
+                <button type="button" class="btn btn-sm btn-secondary open-demo-btn" data-demo="construction" data-i18n="inspectBtn">Inspect Responsive Preview</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="transparency-note" data-i18n="portNote">Concept label notice: These four previews are demonstration concepts created by NEXORA DIGITAL to show layout and responsive behavior—not completed client projects or fabricated client metrics.</p>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="prcEyebrow">04 / PRICING PACKAGES</span>
+            <h2 data-i18n-html="prcTitle">Transparent packages <span class="text-muted">with clear boundaries.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="prcLead">Start with a clear base package and review any optional extras in writing before approving work.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card pricing-card">
+            <div class="tier-header">
+              <span class="tier-badge">STARTER</span>
+              <div class="tier-price">€249</div>
+              <p class="tier-desc" data-i18n="t1Desc">A clean one-page website for freelancers, solo professionals, or new local businesses.</p>
+            </div>
+            <ul class="tier-features">
+              <li data-i18n="t1F1">Professional one-page website</li>
+              <li data-i18n="t1F2">Responsive design</li>
+              <li data-i18n="t1F3">Contact section</li>
+              <li data-i18n="t1F4">Basic SEO setup</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#contact" data-prefill-package="STARTER — €249" data-prefill-budget="€249 — STARTER" data-i18n="t1Btn">Choose STARTER (€249)</a>
+          </article>
+
+          <article class="card pricing-card featured-tier">
+            <div class="popular-pill" data-i18n="t2Popular">POPULAR FOR SMALL BUSINESS</div>
+            <div class="tier-header">
+              <span class="tier-badge accent">BUSINESS</span>
+              <div class="tier-price">€499</div>
+              <p class="tier-desc" data-i18n="t2Desc">A structured multi-page business website for local companies growing their online presence.</p>
+            </div>
+            <ul class="tier-features">
+              <li data-i18n="t2F1">Multi-section business website</li>
+              <li data-i18n="t2F2">Up to 5 pages</li>
+              <li data-i18n="t2F3">Contact form</li>
+              <li data-i18n="t2F4">Responsive design</li>
+              <li data-i18n="t2F5">Basic SEO setup</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#contact" data-prefill-package="BUSINESS — €499" data-prefill-budget="€499 — BUSINESS" data-i18n="t2Btn">Choose BUSINESS (€499)</a>
+          </article>
+
+          <article class="card pricing-card">
+            <div class="tier-header">
+              <span class="tier-badge">PREMIUM</span>
+              <div class="tier-price">€799</div>
+              <p class="tier-desc" data-i18n="t3Desc">An extended website for businesses needing up to 10 pages, deeper customization, and extra features.</p>
+            </div>
+            <ul class="tier-features">
+              <li data-i18n="t3F1">Extended professional website</li>
+              <li data-i18n="t3F2">Up to 10 pages</li>
+              <li data-i18n="t3F3">Advanced design</li>
+              <li data-i18n="t3F4">More customization</li>
+              <li data-i18n="t3F5">SEO setup</li>
+              <li data-i18n="t3F6">Additional functionality depending on requirements</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#contact" data-prefill-package="PREMIUM — €799" data-prefill-budget="€799 — PREMIUM" data-i18n="t3Btn">Choose PREMIUM (€799)</a>
+          </article>
+        </div>
+
+        <div class="pricing-disclosure" role="note" data-i18n-html="prcDisclosure">
+          <strong>Pricing &amp; Consent Notice:</strong> Package prices cover the specified website design and build scope. Custom functionality, domain registration, web hosting, and third-party services or subscriptions may cost extra and will be discussed and agreed in advance. <strong>Customers are never charged automatically without their explicit consent.</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK PROCESS -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="procEyebrow">05 / WORK PROCESS</span>
+            <h2 data-i18n-html="procTitle">How we build <span class="text-muted">step by step.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="procLead">A clear, collaborative process from initial inquiry to launch.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="card process-step">
+            <span class="step-num" data-i18n="st1Num">STEP 01</span>
+            <h3 data-i18n="st1Title">Inquiry &amp; Scope</h3>
+            <p data-i18n="st1Desc">You share your goals, business type, and preferred package. We clarify requirements and outline transparent pricing.</p>
+          </article>
+          <article class="card process-step">
+            <span class="step-num" data-i18n="st2Num">STEP 02</span>
+            <h3 data-i18n="st2Title">Layout &amp; Design</h3>
+            <p data-i18n="st2Desc">We shape the page structure, visual hierarchy, and responsive styling aligned with your brand.</p>
+          </article>
+          <article class="card process-step">
+            <span class="step-num" data-i18n="st3Num">STEP 03</span>
+            <h3 data-i18n="st3Title">Build &amp; Testing</h3>
+            <p data-i18n="st3Desc">We write clean HTML, CSS, and JavaScript and check links, forms, and layouts across screen sizes.</p>
+          </article>
+          <article class="card process-step">
+            <span class="step-num" data-i18n="st4Num">STEP 04</span>
+            <h3 data-i18n="st4Title">Review &amp; Launch</h3>
+            <p data-i18n="st4Desc">After your confirmation, we help with hosting/deployment steps so your website goes live over HTTPS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (ONLY GENUINE TESTIMONIALS — NO FAKE REVIEWS) -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="testEyebrow">06 / TESTIMONIALS</span>
+            <h2 data-i18n-html="testTitle">Only genuine feedback, <span class="text-muted">never invented.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="testLead">We do not display fake testimonials, invented ratings, or made-up quotes.</p>
+        </div>
+
+        <div class="card honest-testimonial-box">
+          <div class="honest-badge" data-i18n="testBadge">GENUINE TESTIMONIALS ONLY</div>
+          <h3 data-i18n="testBoxTitle">Real Client Feedback Will Appear Here as Earned</h3>
+          <p data-i18n="testBoxDesc">NEXORA DIGITAL commits to publishing only genuine testimonials from real customers who have worked with us and approved their feedback. If you are looking for a dedicated partner for your business website, reach out via the quote form below.</p>
+          <a class="btn btn-primary" href="#contact" data-prefill-service="Business Website" data-i18n="testCta">Request a Free Quote ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow" data-i18n="faqEyebrow">07 / FAQ</span>
+            <h2 data-i18n-html="faqTitle">Common questions <span class="text-muted">answered clearly.</span></h2>
+          </div>
+          <p class="section-lead" data-i18n="faqLead">Straightforward answers about packages, hosting, devices, and billing.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faqAns1" id="faqBtn1">
+              <span data-i18n="faqQ1">What is included in STARTER (€249), BUSINESS (€499), and PREMIUM (€799)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faqAns1" role="region" aria-labelledby="faqBtn1" hidden>
+              <p data-i18n="faqA1">STARTER (€249) covers a responsive one-page website with a contact section and basic SEO setup. BUSINESS (€499) covers a multi-section site up to 5 pages with a contact form, responsive design, and basic SEO setup. PREMIUM (€799) covers an extended site up to 10 pages with advanced design, more customization, SEO setup, and additional functionality depending on requirements.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faqAns2" id="faqBtn2">
+              <span data-i18n="faqQ2">Can custom features, domains, hosting, or third-party tools cost extra?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faqAns2" role="region" aria-labelledby="faqBtn2" hidden>
+              <p data-i18n="faqA2">Yes. Custom functionality, domain names, hosting plans, and third-party services may cost extra depending on what you need, and any extras are discussed beforehand rather than billed automatically without your consent.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faqAns3" id="faqBtn3">
+              <span data-i18n="faqQ3">Will the website work on mobile phones, tablets, and desktop browsers?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faqAns3" role="region" aria-labelledby="faqBtn3" hidden>
+              <p data-i18n="faqA3">Yes. The site is designed to adapt across desktop, tablet, and smartphone screens and to work in modern versions of Chrome, Edge, Firefox, and Safari.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faqAns4" id="faqBtn4">
+              <span data-i18n="faqQ4">How do I contact NEXORA DIGITAL for a quote?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faqAns4" role="region" aria-labelledby="faqBtn4" hidden>
+              <p data-i18n-html="faqA4">Use the quote request form in the Contact section below or email <strong>mouatazelbakkch@gmail.com</strong> directly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LEAD GENERATION SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="eyebrow" data-i18n="cntEyebrow">08 / CONTACT &amp; LEAD GENERATION</span>
+            <h2 data-i18n-html="cntTitle">Start your project <span class="text-gradient">with NEXORA DIGITAL.</span></h2>
+            <p data-i18n-html="cntLead">Fill out the form with your project details to request a quote. All required fields are validated before submission, and inquiries are routed to <strong>mouatazelbakkch@gmail.com</strong>.</p>
+
+            <div class="direct-contact-card">
+              <span class="direct-label" data-i18n="directEmailLabel">Business Contact Email</span>
+              <a class="direct-email" href="mailto:mouatazelbakkch@gmail.com">mouatazelbakkch@gmail.com</a>
+              <div class="direct-actions">
+                <button type="button" class="btn btn-sm btn-secondary" id="copyEmailBtn" data-i18n="copyEmailBtn">Copy Email</button>
+                <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="privacy-summary">
+              <h3 data-i18n="privTitle">Privacy &amp; Cookies</h3>
+              <p data-i18n-html="privDesc">We only ask for information needed to respond to your inquiry. Review our <button type="button" class="inline-link-btn" id="openPrivacyBtn">Privacy &amp; Cookie Information</button> at any time.</p>
+            </div>
+          </div>
+
+          <div class="card contact-form-card">
+            <form id="quoteForm" novalidate>
+              <!-- Honeypot field for spam protection -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website_url">Leave blank</label>
+                <input type="text" id="website_url" name="_honey" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="fullName"><span data-i18n="lblName">Full name</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="fullName" name="fullName" required maxlength="100" autocomplete="name" data-i18n-placeholder="phName" placeholder="Your full name">
+                  <span class="field-error" id="err-fullName" aria-live="polite"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="businessName"><span data-i18n="lblBusiness">Business name</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="businessName" name="businessName" required maxlength="120" autocomplete="organization" data-i18n-placeholder="phBusiness" placeholder="Your business name">
+                  <span class="field-error" id="err-businessName" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="emailAddress"><span data-i18n="lblEmail">Email address</span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="emailAddress" name="emailAddress" required maxlength="150" autocomplete="email" data-i18n-placeholder="phEmail" placeholder="name@example.com">
+                  <span class="field-error" id="err-emailAddress" aria-live="polite"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="phoneNumber"><span data-i18n="lblPhone">Phone number</span> <span class="opt" data-i18n="lblOptional">(optional)</span></label>
+                  <input type="tel" id="phoneNumber" name="phoneNumber" maxlength="40" autocomplete="tel" data-i18n-placeholder="phPhone" placeholder="Optional phone number">
+                  <span class="field-error" id="err-phoneNumber" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="websiteType"><span data-i18n="lblType">Type of website</span> <span class="req" aria-hidden="true">*</span></label>
+                  <select id="websiteType" name="websiteType" required>
+                    <option value="" data-i18n="optSelectType">Select type of website...</option>
+                    <option value="Business Website" data-i18n="s1Title">Business Website</option>
+                    <option value="Landing Page" data-i18n="s2Title">Landing Page</option>
+                    <option value="E-commerce Website" data-i18n="s3Title">E-commerce Website</option>
+                    <option value="Website Redesign" data-i18n="s4Title">Website Redesign</option>
+                    <option value="Website Maintenance" data-i18n="s5Title">Website Maintenance</option>
+                    <option value="Website Optimization" data-i18n="s6Title">Website Optimization</option>
+                    <option value="Mobile-Friendly Design" data-i18n="s7Title">Mobile-Friendly Design</option>
+                    <option value="Website Hosting Assistance" data-i18n="s8Title">Website Hosting Assistance</option>
+                  </select>
+                  <span class="field-error" id="err-websiteType" aria-live="polite"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="budgetRange"><span data-i18n="lblBudget">Budget</span> <span class="req" aria-hidden="true">*</span></label>
+                  <select id="budgetRange" name="budgetRange" required>
+                    <option value="" data-i18n="optSelectBudget">Select budget...</option>
+                    <option value="€249 — STARTER" data-i18n="budStarter">€249 — STARTER (One-page website)</option>
+                    <option value="€499 — BUSINESS" data-i18n="budBusiness">€499 — BUSINESS (Up to 5 pages)</option>
+                    <option value="€799 — PREMIUM" data-i18n="budPremium">€799 — PREMIUM (Up to 10 pages)</option>
+                    <option value="€800+ — Custom / Additional scope" data-i18n="budCustom">€800+ — Custom / Additional scope</option>
+                    <option value="Unsure — Need guidance" data-i18n="budUnsure">Unsure — Need guidance</option>
+                  </select>
+                  <span class="field-error" id="err-budgetRange" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="projectDescription"><span data-i18n="lblDesc">Project description</span> <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="projectDescription" name="projectDescription" rows="4" required maxlength="2000" data-i18n-placeholder="phDesc" placeholder="Tell us what your business does, what pages or features you want, and your timeline..."></textarea>
+                <span class="field-error" id="err-projectDescription" aria-live="polite"></span>
+              </div>
+
+              <div class="consent-row">
+                <input type="checkbox" id="privacyConsent" name="privacyConsent" required>
+                <label for="privacyConsent"><span data-i18n="lblConsent">I agree that NEXORA DIGITAL may use the details submitted above to respond to my inquiry according to the Privacy Policy.</span> <span class="req" aria-hidden="true">*</span></label>
+              </div>
+              <span class="field-error" id="err-privacyConsent" aria-live="polite"></span>
+
+              <button type="submit" class="btn btn-primary btn-block submit-btn" id="submitBtn" data-i18n="submitBtn">Send Quote Request ↗</button>
+
+              <p class="delivery-note" data-i18n-html="deliveryNote">Sends to <strong>mouatazelbakkch@gmail.com</strong> via FormSubmit HTTPS relay (requires one-time recipient activation on first live submission; if not yet active or offline, you can send via your email client).</p>
+
+              <div class="form-banner" id="formBanner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-text">NEXORA<span class="brand-accent"> DIGITAL</span></span>
+        </a>
+        <p data-i18n="footerTagline">Modern, fast, responsive websites built to help businesses grow online.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#portfolio" data-i18n="footerPort">Portfolio Concepts</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#contact" data-i18n="footerContact">Contact</a>
+        <button type="button" class="inline-link-btn" id="footerPrivacyBtn" data-i18n="footerPriv">Privacy &amp; Cookies</button>
+        <button type="button" class="inline-link-btn" id="footerSettingsBtn" data-i18n="settingsBtn">Settings</button>
+      </nav>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> NEXORA DIGITAL. <span data-i18n="rights">All rights reserved.</span></span>
+        <a href="mailto:mouatazelbakkch@gmail.com">mouatazelbakkch@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WEBSITE SETTINGS MODAL -->
+  <div class="modal-overlay" id="settingsModal" hidden>
+    <div class="modal-dialog modal-narrow" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow" data-i18n="setEyebrow">PREFERENCES &amp; CONTROLS</span>
+          <h3 id="settingsModalTitle" data-i18n="setTitle">Website Settings</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeSettingsModal" aria-label="Close settings">×</button>
+      </div>
+
+      <div class="settings-body">
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setLangLabel">Language / Taal / Langue</h4>
+            <p data-i18n="setLangDesc">Switch the website interface language (English, Nederlands, Français).</p>
+          </div>
+          <div class="setting-actions" role="group" aria-label="Language selection in settings">
+            <button type="button" class="vp-btn lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="vp-btn lang-btn" data-lang="nl">NL</button>
+            <button type="button" class="vp-btn lang-btn" data-lang="fr">FR</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setContrastLabel">High-Contrast Readability</h4>
+            <p data-i18n="setContrastDesc">Increase text and border contrast across cards, labels, and navigation.</p>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="optHighContrast">
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setMotionLabel">Reduced Motion</h4>
+            <p data-i18n="setMotionDesc">Minimize hover lifts, smooth transitions, and decorative glow motion.</p>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="optReducedMotion">
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setCompactLabel">Compact Spacing</h4>
+            <p data-i18n="setCompactDesc">Tighten vertical section spacing for denser reading on desktop and mobile.</p>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="optCompactSpacing">
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setScrollBarLabel">Top Reading Progress Bar</h4>
+            <p data-i18n="setScrollBarDesc">Show or hide the slim progress indicator at the top of the screen.</p>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="optShowScrollBar" checked>
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <h4 data-i18n="setDraftLabel">Save Form Draft Locally</h4>
+            <p data-i18n="setDraftDesc">Keep unfinished quote form inputs in browser storage until submitted or reset.</p>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="optSaveDraft" checked>
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-sm btn-secondary" id="resetSettingsBtn" data-i18n="setResetBtn">Reset to Defaults</button>
+        <button type="button" class="btn btn-sm btn-primary" id="saveCloseSettingsBtn" data-i18n="setDoneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONCEPT PREVIEW MODAL -->
+  <div class="modal-overlay" id="demoModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow" id="demoModalTag">CONCEPT DEMO</span>
+          <h3 id="demoModalTitle">Concept Preview</h3>
+        </div>
+        <div class="viewport-controls" role="group" aria-label="Switch viewport size">
+          <button type="button" class="vp-btn active" data-vp="desktop" data-i18n="vpDesktop">Desktop</button>
+          <button type="button" class="vp-btn" data-vp="mobile" data-i18n="vpMobile">Mobile</button>
+          <button type="button" class="modal-close-btn" id="closeDemoModal" aria-label="Close modal">×</button>
+        </div>
+      </div>
+
+      <div class="demo-stage desktop" id="demoStage">
+        <div class="demo-screen" id="demoScreen"></div>
+      </div>
+
+      <div class="modal-footer">
+        <p class="modal-note" data-i18n="demoNote">Concept demonstration only — customizable for your business.</p>
+        <a href="#contact" class="btn btn-primary" id="demoRequestBtn" data-i18n="demoRequestCta">Request a Quote ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIVACY & COOKIE MODAL -->
+  <div class="modal-overlay" id="privacyModal" hidden>
+    <div class="modal-dialog modal-narrow" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow" data-i18n="privEyebrow">PRIVACY &amp; COOKIE POLICY</span>
+          <h3 id="privacyModalTitle" data-i18n="privModalTitle">Privacy &amp; Cookie Policy</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="closePrivacyModal" aria-label="Close privacy policy">×</button>
+      </div>
+
+      <div class="policy-content" data-i18n-html="privBody">
+        <h4>1. Contact &amp; Inquiry Handling</h4>
+        <p>Inquiries submitted through NEXORA DIGITAL are directed to <strong>mouatazelbakkch@gmail.com</strong> so we can answer your request and provide quote information.</p>
+
+        <h4>2. Data Collected</h4>
+        <p>We collect only the fields entered in the form (name, business name, email, optional phone number, website type, budget, and project description). No unnecessary personal information or passwords are collected.</p>
+
+        <h4>3. How Information Is Sent</h4>
+        <p>Form data is sanitized on the client and submitted over HTTPS to FormSubmit for delivery to <strong>mouatazelbakkch@gmail.com</strong>, with a <code>mailto:</code> option if background relay delivery is unavailable or awaiting activation.</p>
+
+        <h4>4. Cookies &amp; Storage</h4>
+        <p>This website does not set advertising cookies or third-party tracking cookies. Local browser storage is only used for your selected language, display preferences, and optional form draft. We do not claim formal legal certification or GDPR compliance without an independent legal/compliance audit.</p>
+      </div>
+
+      <div class="modal-footer">
+        <span>NEXORA DIGITAL</span>
+        <button type="button" class="btn btn-primary" id="acceptPrivacyBtn" data-i18n="privCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
